@@ -1,0 +1,7 @@
+# إنشاء مشروع Next.js
+npx create-next-app@latest my-crud-app
+cd my-crud-app
+
+# تثبيت مكتبة pg للاتصال بـ PostgreSQL
+npm install pg
+npm install -D @types/pg
